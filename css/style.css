@@ -1,0 +1,972 @@
+@font-face {
+  font-family: 'SkiltGothic-Regular';
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Regular.eot');
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Regular.eot?#iefix') format('embedded-opentype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Regular.otf') format('otf'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Regular.ttf') format('truetype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Regular.woff') format('woff'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Regular.woff2') format('woff2');
+}
+
+
+@font-face {
+  font-family: 'SkiltGothic-Medium';
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Medium.eot');
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Medium.eot?#iefix') format('embedded-opentype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Medium.woff2') format('woff2'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Medium.woff') format('woff'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'SkiltGothic-Bold';
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Bold.eot');
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Bold.eot?#iefix') format('embedded-opentype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Bold.otf') format('otf'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Bold.ttf') format('truetype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Bold.woff') format('woff'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'SkiltGothic-Light';
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Light.eot');
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Light.eot?#iefix') format('embedded-opentype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Light.otf') format('otf'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Light.ttf') format('truetype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Light.woff') format('woff'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Light.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'SkiltGothic-Semibold';
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Semibold.eot');
+  src: url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Semibold.eot?#iefix') format('embedded-opentype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Semibold.otf') format('otf'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Semibold.ttf') format('truetype'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Semibold.woff') format('woff'),
+       url('https://www.eltiempo.com/infografias/2024/05/infografia_semaforo/fonts/SkiltGothic-Semibold.woff2') format('woff2');
+}
+
+
+
+/*---profe norman---*/
+
+:root{
+    --colorPrincipal: yellow;
+    --fuente: clamp(20px, 2vw, 25px);
+    --contenedor:  min(100%, 500px);
+}
+
+/*---profe norman---*/
+
+
+*{
+	margin: 0px;
+	padding: 0px;
+	box-sizing: border-box;
+}
+
+
+.contenedor_semaforo {
+    position: absolute;
+    width: 80px;
+    display: table;
+    /* background-color: blue; */
+    top: 41px;
+    left: 41px;
+}
+
+.switch_semaforo {
+
+    width: 77%;
+    height: 31px;
+    background-color: #fff;
+    border-radius: 26px;
+    margin: 0px auto 10px auto;
+    position: relative;
+    padding: 2px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.text_botones {
+    color: #fff;
+    text-align: center;
+    color: #fff;
+    line-height: 15px;
+    margin-bottom: 13px;
+    font-family: 'SkiltGothic-Light';
+}
+
+.circulos_encendido {
+    width: 27px;
+    height: 27px;
+    border-radius: 100%;
+}
+
+.circulo_rojo {
+    background-color: #bf282e;
+    position: absolute;
+    left: 32px;
+}
+
+.circulo_amarillo {
+    background-color: #fa911c;
+    position: absolute;
+    left: 3px;
+}
+
+.circulo_verde{
+    background-color:#38b649;
+    position: absolute;
+    left: 3px;
+}
+
+.base_1{
+
+    opacity: 1;
+}
+
+.base_2{
+
+    opacity: 0.5;
+}
+
+.base_2:hover{
+
+    opacity: 0.7;
+}
+
+
+.base_3{
+
+    opacity: 0.5;
+}
+
+.base_3:hover{
+
+    opacity: 0.7;
+}
+
+.contenedor_principal_semaforo {
+    width: 100%;
+    max-width: 1200px;
+    display: table;
+    background-color: #ac1921;
+    transition: background-color 1s;
+    padding-top: 3px;
+    margin: auto;
+    position: relative;
+    padding-bottom: 40px;
+    padding: 10px 20px 40px 20px;
+}
+
+.contenedor_fijo_semaforo {
+
+    width: 100%;
+    max-width: 1100px;
+    display: table;
+   /*---background-color: blue;---*/
+    margin: auto;
+}
+
+.base_header_lx {
+    width: 100%;
+    border-bottom: 1px solid #ffffff82;
+    padding: 36px 20px 14px 20px;
+    display: table;
+}
+
+.base_icono{
+
+	width: auto;
+	display: table;
+	float: left;
+}
+
+.base_texto {
+
+    width: auto;
+    display: table;
+    float: left;
+    padding-left: 9px;
+}
+
+
+
+.icono_seccion_infografia {
+   
+    width: 125px !important;
+}
+
+
+
+.texto_grande {
+    font-size: 65px;
+    color: #fff;
+    padding: 9px 0px 0px 0px;
+    text-transform: uppercase;
+    font-family: 'SkiltGothic-Bold';
+     margin-bottom: 24px;
+}
+
+.texto_pequeno {
+    text-transform: uppercase;
+    color: #fff;
+    margin-top: -25px;
+    font-size: 28px;
+    font-family: 'SkiltGothic-Light';
+    font-weight: 100;
+}
+
+.texto_pequeno2 {
+    text-transform: uppercase;
+    color: #fff;
+    margin-top: 6px;
+    font-size: 18px;
+    font-family: 'SkiltGothic-Light';
+    font-weight: 100;
+}
+
+.txt_detalle_inf {
+    font-size: 16px;
+    position: relative;
+    top: -2px;
+    left: 10px;
+        color: #fff;
+}
+
+.contenedor_graficos_infografia {
+    width: 100%;
+    max-width: 1050px;
+    margin: auto;
+    display: table;
+}
+
+
+.base_porcentaje_sf {
+    width: 350px;
+    float: left;
+    height: 450px;
+    display: flex;
+    align-items: center;
+}
+
+.base_textos_porcentaje{
+
+	width: auto;
+	display: table;
+	margin: auto;
+}
+
+.slider_tarjetas_semaforo {
+    width: 100%;
+    max-width: 1290px;
+    display: table;
+    margin: 19px auto 0px auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.txt_porcentaje {
+    font-size: 100px;
+    text-align: center;
+    color: #fff;
+    display: block;
+    margin-bottom: 13px;
+    font-family: 'SkiltGothic-Semibold';
+}
+
+.detalle_porentaje {
+    color: #fff;
+    text-align: center;
+    font-size: 27px;
+    font-family: 'SkiltGothic-Light';
+    position: relative;
+    top: -19px;
+}
+
+.base_cifras_sf {
+    width: 100%;
+    max-width: 700px;
+    height: 450px;
+    float: left;
+}
+
+.base_graficos_semaforo {
+    width: 100%;
+    display: table;
+    height: 391px;
+    position: relative;
+    border-bottom: 1px solid #ffffff78;
+}
+
+.barra_grafico1 {
+    width: 280px;
+    height: 0px;
+    left: 0px;
+    background-color: #ffff;
+    margin-left: 0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: absolute;
+    bottom: 0;
+}
+
+
+.barra_grafico2{
+
+    width: 280px;
+    height: 0px;
+    right: 66px;
+    background-color: #ffff;
+    margin-left: 48px;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    bottom: 0;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.cifra_de_barra1 {
+    font-size: 38px;
+    text-align: center;
+    color: #ac1921;
+    font-family: 'SkiltGothic-Bold';
+    transition: background-color 1s;
+    text-shadow: 1px 0 #fff, -1px 0 #fff, 0 0px #fff, 0 -1px #fff, 1px 1px #fff, -1px -1px #fff, 1px -1px #fff, -1px 1px #fff;
+}
+
+.cifra_de_barra2 {
+    font-size: 38px;
+    text-align: center;
+    color: #ac1921;
+    font-family: 'SkiltGothic-Bold';
+    transition: background-color 1s;
+    text-shadow: 1px 0 #fff, -1px 0 #fff, 0 0px #fff, 0 -1px #fff, 1px 1px #fff, -1px -1px #fff, 1px -1px #fff, -1px 1px #fff;
+}
+
+.base_detalles_barras{
+
+	width: 100%;
+	height: 50px;
+	background-color: #fff;
+
+}
+
+.enunciado_barra {
+    font-size: 20px;
+    position: absolute;
+    bottom: -36px;
+    text-align: center;
+    width: 133px;
+    margin: 0px auto;
+    left: 0px;
+    right: 0px;
+    color: #fff;
+    line-height: 22px;
+    font-family: 'SkiltGothic-Light';
+}
+
+
+.slider_infinito_ltsx {
+   
+    width: 6000px;
+    /*--background-color: #e400ff;--*/
+    display: table;
+    height: 241px;
+    transition: transform .2s;
+    transform: translate3d(0px, 0px, 0px);
+}
+
+.tarjeta_slider_z1 {
+    width: 148px;
+    padding: 10px 11px;
+    height: 197px;
+    background-color: #d1242a;
+    margin-left: 26px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    float: left;
+    cursor: pointer;
+    margin-top: 27px;
+    transition: transform .2s, background-color 1s;
+}
+
+.tarjeta_slider_z1:hover{
+
+	transform: translateY(-15px);
+}
+
+
+.titulo_tarjeta {
+    color: #fff;
+    text-align: center;
+    line-height: 17px;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-family: 'SkiltGothic-Light';
+    font-weight: 100;
+    margin-bottom: 0px;
+}
+
+.imagen_tarjeta {
+    width: 70% !important;
+    margin-top: 12px !important;
+    display: initial !important;
+}
+
+.base_detalle_tarjeta{
+
+	width: 100%;
+	display: table;
+	text-align: center;
+}
+
+
+.controles_slider {
+
+    width: 100%;
+    display: table;
+    /*---background-color: #b92323;----*/
+    position: absolute;
+    z-index: 8;
+    top: 45%;
+}
+
+.base_slider_ctrl {
+    width: 1200px;
+    margin: auto;
+    display: block;
+    overflow: hidden;
+    position: relative;
+    z-index: 8;
+}
+
+.btn-back {
+    width: 30px !important;
+    float: left;
+    position: relative;
+    transition: transform .2s;
+    cursor: pointer;
+}
+
+.btn-back:hover{
+
+	transform: scale(1.1);
+}
+
+
+.btn-next {
+    width: 30px !important;
+    float: right;
+    position: relative;
+    transition: transform .2s;
+    cursor: pointer;
+}
+
+.btn-next:hover{
+
+	transform: scale(1.1);
+}
+
+.texto_fuente {
+    padding: 3px 0px 0px 0px;
+    color: #fff;
+    text-align: center;
+    font-size: 20px;
+    font-family: 'SkiltGothic-Light';
+}
+
+
+
+.texto_fuente3 {
+    
+    padding: 3px 102px 0px 0px;
+    color: #fff;
+    text-align: right;
+    font-size: 16px;
+    font-style: italic;
+    font-family: 'SkiltGothic-Light';
+}
+
+
+
+
+
+
+.tarjeta_naranja{
+
+
+    display: none;
+}
+
+.tarjeta_verde{
+
+    display: none;
+}
+
+.verde{
+
+    display: none;
+}
+
+.cerrar{
+
+    display: none;
+}
+
+.borde_blanco{
+
+     -webkit-text-stroke: 0.8px #fff;
+}
+
+
+
+
+.contenedor_semaforo {
+    position: absolute;
+    width: 80px;
+    display: table;
+    /* background-color: blue; */
+    top: 408px;
+    left: 364px;
+}
+
+.base_header_lx {
+    width: 100%;
+    max-width: 1000px;
+    border-bottom: 1px solid #ffffff82;
+    padding: 36px 20px 14px 20px;
+    display: table;
+    margin: auto;
+}
+
+.contenedor_semaforo {
+    position: absolute;
+    width: 80px;
+    display: table;
+    /* background-color: blue; */
+    top: 13px;
+    left: 4px;
+}
+
+.base_slider_ctrl {
+    width: 1000px;
+}
+
+
+.slider_tarjetas_semaforo {
+    width: 100%;
+    max-width: 1120px;
+    display: table;
+}
+
+.base_header_lx {
+
+    margin-left: 40px;
+}
+
+.base_contenido_barra_graficos{
+
+    width: 100%;
+    display: table;
+}
+
+.centrar_base_lyxt{
+
+    width: 100%;
+    display: table;
+}
+
+/*ADICION CÓDIGO SEBAS*/
+.texto-inicial {
+    font-family: 'SkiltGothic-Regular';
+    font-size: 20px;
+    width: 96%;
+    margin: auto;
+    max-width: 600px;
+    margin-left: 2%;
+    line-height: 22px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid;
+}
+/*ADICION CÓDIGO SEBAS*/
+
+@media(max-width: 613px){
+
+
+.contenedor_principal_semaforo{
+
+    padding: 10px 0px 40px 0px;
+
+}
+/*ADICION CÓDIGO SEBAS*/
+.texto-inicial {
+    font-family: 'SkiltGothic-Regular';
+    font-size: 20px;
+    width: 96%;
+    margin: auto;
+    max-width: 600px;
+    margin-left: 2%;
+    line-height: 22px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid;
+    padding-bottom: 10px;
+}
+/*ADICION CÓDIGO SEBAS*/
+
+.esconder_mobile{
+
+    display: none;
+}
+
+.contenedor_principal_semaforo {
+    transition: background-color 1s;
+    padding-top: 192px;
+    /*height: 100vh;*/
+}
+
+
+.cerrar {
+    display: block;
+    cursor: pointer;
+    position: absolute;
+    right: 18px;
+    font-size: 43px;
+    color: #fff;
+    top: -2px;
+    font-family: 'SkiltGothic-Bold';
+}
+
+.base_porcentaje_sf {
+    width: 100%;
+    height: auto;
+    display: table;
+    margin-top: 30px;
+}
+
+  .txt_porcentaje {
+    font-size: 47px;
+    margin-bottom: 27px;
+  }
+
+
+.detalle_porentaje {
+    top: -25px;
+    font-size: 17px;
+}
+
+    .base_cifras_sf {
+        width: 100%;
+        display: table;
+        height: auto;
+        position: relative;
+        float: inherit;
+        padding: 0px 60px;
+        top: 0;
+    }
+
+.barra_grafico1 {
+    width: 40%;
+    position: absolute;
+    float: left;
+    bottom: 0;
+}
+
+.barra_grafico2 {
+    height: auto;
+    width: 40%;
+    position: absolute;
+    float: right;
+    right: 0;
+    bottom: 0;
+}
+
+.icono_seccion_infografia {
+    width: 100%;
+}
+
+.base_icono {
+    width: 18%;
+}
+
+.base_texto {
+    width: 79%;
+    padding-left: 16px;
+}
+
+  .texto_grande {
+    font-size: 29px;
+    padding: 0px 0px 0px px;
+    width: 100%;
+    line-height: 29px;
+    margin-bottom: 28px;
+  }
+
+.texto_pequeno {
+    font-size: 27px;
+    width: 100%;
+    display: grid;
+    line-height: 28px;
+}
+
+.texto_pequeno2 {
+   display: none;
+}
+
+.txt_detalle_inf {
+    left: 0;
+    line-height: 19px;
+    top: 1px;
+    font-size: 14px;
+}
+
+    .texto_fuente {
+        color: #fff;
+        position: relative;
+        top: 0;
+    }
+
+.contenedor_fijo_semaforo {
+        position: fixed;
+        width: 100%;
+        display: none;
+        background-color: rgb(0, 0, 0);
+        z-index: 9;
+        top: 0;
+        height: 100%;
+        z-index: 999999;
+        overflow-y: scroll;
+    }
+
+.base_slider_ctrl {
+    width: 100%;
+}
+
+.slider_infinito_ltsx {
+    width: 94% !important;
+    display: table;
+    height: auto;
+    margin-bottom: 21px;
+    margin: 0px auto 22px auto;
+}
+
+.contenedor_semaforo {
+    display: block;
+    position: absolute;
+    background-color: #2b2929;
+    margin: 20px auto;
+    left: 0;
+    right: 0px;
+    top: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+}
+
+
+
+.controles_slider{
+
+    display: none !important;
+}
+
+.base_graficos_semaforo {
+
+    width: 100%;
+    display: table;
+    height: 248px;
+    /* background-color: blue; */
+    margin-bottom: 59px;
+    position: relative;
+    border-bottom: 2px solid #ffffff78;
+}
+
+
+.cifra_de_barra1 {
+
+    font-size: 30px;
+
+}
+
+
+
+.cifra_de_barra2 {
+    font-size: 30px;
+
+}
+
+.tarjeta_slider_z1 {
+    width: 38%;
+}
+
+
+.contenedor_principal_mobile {
+    width: 100%;
+    height: auto;
+    display: table;
+    background-color: #ac1921;
+    transition: background-color 1s;
+}
+
+.enunciado_barra.enunciado_barra2 {
+    bottom: -36px;
+    position: absolute;
+}
+
+p.enunciado_barra {
+    position: absolute;
+    bottom: -36px;
+}
+
+.base_header_lx {
+    margin-left: 0px;
+}
+
+
+.base_contenido_barra_graficos {
+        display: flex;
+        align-items: center;
+        height: auto;
+    }
+
+
+.texto_fuente3 {
+    padding: 3px 0px 0px 0px;
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+}
+
+.imagen_tarjeta {
+    width: 70% !important;
+    margin-top: 12px !important;
+    display: inline-block !important;
+}
+
+
+}
+
+
+
+@media(max-width: 385px){
+
+
+.cifra_de_barra1 {
+    font-size: 23px;
+}
+
+.cifra_de_barra2 {
+    font-size: 23px;
+}
+
+.texto_grande {
+        font-size: 24px;
+        width: 100%;
+        line-height: 29px;
+        margin-bottom: 27px;
+    }
+
+
+.icono_seccion_infografia {
+        width: 97px !important;
+        margin-top: 22px;
+        max-width: initial !important;
+    }
+
+    .txt_porcentaje {
+        font-size: 44px;
+        margin-bottom: 15px;
+    }
+
+    .base_porcentaje_sf {
+        width: 100%;
+        height: auto;
+        display: table;
+        margin-top: 8px;
+    }
+
+          .texto_grande {
+        font-size: 19px;
+        width: 100%;
+        line-height: 25px;
+        margin-bottom: 24px;
+        margin-top: -6px;
+    }
+
+    .texto_pequeno {
+        font-size: 19px;
+        line-height: 25px;
+    }
+
+    .detalle_porentaje {
+        top: -15px;
+        font-size: 16px;
+    }
+
+
+
+}
+
+
+@media(max-width: 365px){
+
+
+.enunciado_barra.enunciado_barra2 {
+    bottom: -36px;
+    position: absolute;
+    font-size: 18px;
+}
+
+p.enunciado_barra {
+    position: absolute;
+    bottom: -36px;
+    font-size: 18px;
+}
+
+
+}
+
+
+
+@media(max-width: 345px){
+
+        .texto_grande {
+        font-size: 15px;
+    }
+
+    .texto_pequeno {
+        font-size: 16px;
+        line-height: 18px;
+    }
+
+    .texto_fuente {
+        color: #fff;
+        position: relative;
+        top: -69px;
+        font-size: 16px;
+    }
+
+        .icono_seccion_infografia {
+        width: 70px !important;
+        margin-top: -8px;
+    }
+
+    .base_graficos_semaforo {
+        width: 100%;
+        display: table;
+        height: 230px;
+    }
+
+
+    .base_header_lx {
+       
+        padding: 66px 20px 14px 20px;
+    }
+
+}

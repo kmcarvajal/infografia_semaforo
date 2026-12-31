@@ -1,0 +1,247 @@
+{
+	"rojo" : [
+		
+		{
+			"id":"2",
+			"iconoTitulo":"img/produccion_de_cafe.svg",
+			"titulo":"PRODUCCIÓN MENSUAL",
+			"titulo2": "DE CAFÉ",
+			"detalleTitulo" : "(Millones de sacos de 60 kilos)",
+			"fuente": "Federación Nacional de Cafeteros",
+			"textoIndicadorUno": "Ene-nov 2025",
+			"textoIndicadorDos": "Ene-nov 2026",
+			"porcentaje1":"12,44",
+			"porcentaje2":"11,16",
+			"textoVariacion":"Variación en un año",
+			"variacion":"-10,3%"
+			
+
+		},
+		{
+			"id":"6",
+			"iconoTitulo":"img/agencia_de_viajes.svg",
+			"titulo":"VENTAS DE LAS AGENCIAS",
+			"titulo2": "DE VIAJES",
+			"detalleTitulo" : "(Promedio mensual del índice de ingresos descontando la inflación, a precios de 2026)",
+			"fuente": "Dane, cálculo EL TIEMPO",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1":"123,3",
+			"porcentaje2":"116,2",
+			"textoVariacion":"Variación en un año",
+			"variacion":"-5,7%"
+			
+
+		},
+		{
+
+			"id":"9",
+			"iconoTitulo":"img/ocupacion_hotelera.svg",
+			"titulo":"OCUPACIÓN",
+			"titulo2": "HOTELERA",
+			"detalleTitulo" : "(Porcentaje de ocupación, promedio mensual)",
+			"fuente": "Dane",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1":"49,3",
+			"porcentaje2":"48,4",
+			"textoVariacion":"Variación en un año",
+			"variacion":"-1,9%"
+			
+		},
+		{
+
+			"id":"7",
+			"iconoTitulo":"img/produccion_petrolera.svg",
+			"titulo":"PRODUCCIÓN",
+			"titulo2": "PETROLERA",
+			"detalleTitulo" : "(Barriles diarios)",
+			"fuente": "ANH",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1":"746.922",
+			"porcentaje2":"736.836",
+			"textoVariacion":"Variación en un año",
+			"variacion":"-1,4%"
+			
+
+		}
+
+	],
+
+	"naranja" : [		
+
+		{
+			"id":"3",
+			"iconoTitulo":"img/produccion_industrial.svg",
+			"titulo":"PRODUCCIÓN REAL ",
+			"titulo2": "DE LA INDUSTRIA",
+			"detalleTitulo" : "(Promedio mensual del Índice de producción real en lo corrido de año)",
+			"fuente": "Dane",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1":"108,4",
+			"porcentaje2":"110,2",
+			"textoVariacion":"Variación en un año",
+			"variacion":"1,7%"
+			
+		},
+		{
+			"id":"13",
+			"iconoTitulo":"img/senso_exportaciones.svg",
+			"titulo":"CENSO DE EDIFICACIONES",
+			"titulo2": "",
+			"detalleTitulo" : "(Área en proceso, millones de metros cuadrados. Promedio trimestral durante el año).",
+			"fuente": "Dane",
+			"textoIndicadorUno": "I trim. 2025",
+			"textoIndicadorDos": "I trim. 2026",
+			"porcentaje1":"27",
+			"porcentaje2":"26,5",
+			"textoVariacion":"Variación en un año",
+			"variacion":"-1,6%"
+			
+		}
+		
+	],
+
+	"verde":[
+		
+		{
+			"id":"14",
+			"iconoTitulo":"img/gasto_mensual_de_los_hogares.svg",
+			"titulo":"GASTO MENSUAL",
+			"titulo2": "DE LOS HOGARES",
+			"detalleTitulo" : "(Billones de pesos constantes, a precios de abril de 2026)",
+			"fuente": "Raddar, cálculo EL TIEMPO",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1":"393",
+			"porcentaje2":"404",
+			"textoVariacion":"Variación",
+			"variacion":"2,6%"
+			
+		},
+		{
+
+			"id":"10",
+			"iconoTitulo":"img/ganancias_del_sistema_financiero.svg",
+			"titulo":"UTILIDADES",
+			"titulo2": "DE LAS ENTIDADES FINANCIERAS",
+			"detalleTitulo" : "(Billones de pesos)",
+			"fuente": "Superfinanciera",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1":"9,1",
+			"porcentaje2":"8,8",
+			"textoVariacion":"Variación en un año",
+			"variacion":"-2,5%"
+		},
+		{
+			"id":"0",
+			"iconoTitulo":"img/despacho_de_cemento_gris.svg",
+			"titulo":"DESPACHOS DE ",
+			"titulo2": "CEMENTO GRIS",
+			"detalleTitulo" : "(Millones de toneladas)",
+			"fuente": "Dane",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1":"3,97",
+			"porcentaje2":"4,19",
+			"textoVariacion":"Variación",
+			"variacion":"5,6%"
+			
+		},
+		{
+			"id":"1",
+			"iconoTitulo":"img/transporte_aereo_pasajeros.svg",
+			"titulo":"TRANSPORTE AÉREO ",
+			"titulo2": "DE PASAJEROS",
+			"detalleTitulo" : "(Millones de pasajeros)",
+			"fuente": "Aerocivil",
+			"textoIndicadorUno": "Ene-may 2025",
+			"textoIndicadorDos": "Ene-may 2026",
+			"porcentaje1":"22,7",
+			"porcentaje2":"24,3",
+			"textoVariacion":"Variación en un año",
+			"variacion":"7,2%"
+			
+
+		},
+		{
+			"id":"4",
+			"iconoTitulo":"img/consumo_de_energia_electrica.svg",
+			"titulo":"CONSUMO",
+			"titulo2": "DE ENERGÍA ELÉCTRICA",
+			"detalleTitulo" : "(Gigavatios hora)",
+			"fuente": "XM",
+			"textoIndicadorUno": "Ene-may 2025",
+			"textoIndicadorDos": "Ene-may 2026",
+			"porcentaje1":"34.176",
+			"porcentaje2":"36.093",
+			"textoVariacion":"Variación en un año",
+			"variacion":"5,6%"
+
+		},
+		{
+			"id":"5",
+			"iconoTitulo":"img/indice_de_inversion_hogares.svg",
+			"titulo":"INDICADOR DE PRODUCCIÓN",
+			"titulo2": "DE OBRAS CIVILES",
+			"detalleTitulo" : "(Promedio durante lo corrido del año, precios constantes)",
+			"fuente": "Dane",
+			"textoIndicadorUno": "I trim. 2025",
+			"textoIndicadorDos": "I trim. 2026",
+			"porcentaje1":"91,0",
+			"porcentaje2":"91,5",
+			"textoVariacion":"Variación en un año",
+			"variacion":"0,6%"
+			
+
+		},
+		{
+
+			"id":"8",
+			"iconoTitulo":"img/ventas_del_comercio.svg",
+			"titulo":"VENTAS DEL COMERCIO",
+			"titulo2": "AL POR MENOR",
+			"detalleTitulo" : "(Promedio mensual en lo corrido de año del Índice de ventas reales)",
+			"fuente": "Dane",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1":"117,4",
+			"porcentaje2":"131,7",
+			"textoVariacion":"Variación",
+			"variacion":"12,1%"
+		},
+		{
+			"id":"12",
+			"iconoTitulo":"img/exportaciones.svg",
+			"titulo":"EXPORTACIONES",
+			"titulo2": "",
+			"detalleTitulo" : "(Millones de dólares)",
+			"fuente": "Dane",
+			"textoIndicadorUno": "Ene-abr 2025",
+			"textoIndicadorDos": "Ene-abr 2026",
+			"porcentaje1": "16.074",
+			"porcentaje2": "18.403",
+			"textoVariacion":"Variación",
+			"variacion":"14,5%"
+			
+		},
+		{
+			"id":"11",
+			"iconoTitulo":"img/venta_vehiculos_nuevos.svg",
+			"titulo":"VENTA DE VEHÍCULOS",
+			"titulo2": "NUEVOS",
+			"detalleTitulo" : "(Unidades matriculadas)",
+			"fuente": "Andemos",
+			"textoIndicadorUno": "Ene-may 2025",
+			"textoIndicadorDos": "Ene-may 2026",
+			"porcentaje1":"87.033",
+			"porcentaje2":"128.783",
+			"textoVariacion":"Variación en un año",
+			"variacion":"48,0%"
+			
+		}
+	]
+}

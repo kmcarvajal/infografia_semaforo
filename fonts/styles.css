@@ -1,0 +1,9 @@
+@font-face {
+  font-family: 'SkiltGothic-Regular';
+  src: url(./SkiltGothic-Regular.eot);
+  src: url(./SkiltGothic-Regular.eot?#iefix) format('embedded-opentype'),
+       url(./SkiltGothic-Regular.otf) format('otf'),
+       url(./SkiltGothic-Regular.ttf) format('truetype'),
+       url(./SkiltGothic-Regular.woff) format('woff'),
+       url(./SkiltGothic-Regular.woff2) format('woff2');
+}
