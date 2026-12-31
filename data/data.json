@@ -2,7 +2,7 @@
 	"rojo" : [
 		
 		{
-			"id":"2",
+
 			"iconoTitulo":"img/produccion_de_cafe.svg",
 			"titulo":"PRODUCCIÓN MENSUAL",
 			"titulo2": "DE CAFÉ",
@@ -18,7 +18,7 @@
 
 		},
 		{
-			"id":"6",
+
 			"iconoTitulo":"img/agencia_de_viajes.svg",
 			"titulo":"VENTAS DE LAS AGENCIAS",
 			"titulo2": "DE VIAJES",
@@ -35,7 +35,6 @@
 		},
 		{
 
-			"id":"9",
 			"iconoTitulo":"img/ocupacion_hotelera.svg",
 			"titulo":"OCUPACIÓN",
 			"titulo2": "HOTELERA",
@@ -51,7 +50,6 @@
 		},
 		{
 
-			"id":"7",
 			"iconoTitulo":"img/produccion_petrolera.svg",
 			"titulo":"PRODUCCIÓN",
 			"titulo2": "PETROLERA",
@@ -72,7 +70,7 @@
 	"naranja" : [		
 
 		{
-			"id":"3",
+
 			"iconoTitulo":"img/produccion_industrial.svg",
 			"titulo":"PRODUCCIÓN REAL ",
 			"titulo2": "DE LA INDUSTRIA",
@@ -87,7 +85,7 @@
 			
 		},
 		{
-			"id":"13",
+
 			"iconoTitulo":"img/senso_exportaciones.svg",
 			"titulo":"CENSO DE EDIFICACIONES",
 			"titulo2": "",
@@ -107,7 +105,7 @@
 	"verde":[
 		
 		{
-			"id":"14",
+
 			"iconoTitulo":"img/gasto_mensual_de_los_hogares.svg",
 			"titulo":"GASTO MENSUAL",
 			"titulo2": "DE LOS HOGARES",
@@ -123,7 +121,6 @@
 		},
 		{
 
-			"id":"10",
 			"iconoTitulo":"img/ganancias_del_sistema_financiero.svg",
 			"titulo":"UTILIDADES",
 			"titulo2": "DE LAS ENTIDADES FINANCIERAS",
@@ -137,7 +134,7 @@
 			"variacion":"2,9%"
 		},
 		{
-			"id":"0",
+
 			"iconoTitulo":"img/despacho_de_cemento_gris.svg",
 			"titulo":"DESPACHOS DE ",
 			"titulo2": "CEMENTO GRIS",
@@ -152,7 +149,7 @@
 			
 		},
 		{
-			"id":"1",
+
 			"iconoTitulo":"img/transporte_aereo_pasajeros.svg",
 			"titulo":"TRANSPORTE AÉREO ",
 			"titulo2": "DE PASAJEROS",
@@ -168,7 +165,7 @@
 
 		},
 		{
-			"id":"4",
+
 			"iconoTitulo":"img/consumo_de_energia_electrica.svg",
 			"titulo":"CONSUMO",
 			"titulo2": "DE ENERGÍA ELÉCTRICA",
@@ -183,7 +180,7 @@
 
 		},
 		{
-			"id":"5",
+
 			"iconoTitulo":"img/indice_de_inversion_hogares.svg",
 			"titulo":"INDICADOR DE PRODUCCIÓN",
 			"titulo2": "DE OBRAS CIVILES",
@@ -200,7 +197,6 @@
 		},
 		{
 
-			"id":"8",
 			"iconoTitulo":"img/ventas_del_comercio.svg",
 			"titulo":"VENTAS DEL COMERCIO",
 			"titulo2": "AL POR MENOR",
@@ -214,7 +210,7 @@
 			"variacion":"10,8%"
 		},
 		{
-			"id":"12",
+
 			"iconoTitulo":"img/exportaciones.svg",
 			"titulo":"EXPORTACIONES",
 			"titulo2": "",
@@ -229,7 +225,7 @@
 			
 		},
 		{
-			"id":"11",
+
 			"iconoTitulo":"img/venta_vehiculos_nuevos.svg",
 			"titulo":"VENTA DE VEHÍCULOS",
 			"titulo2": "NUEVOS",

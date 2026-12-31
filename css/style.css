@@ -556,7 +556,8 @@
 }
 
 .base_slider_ctrl {
-    width: 1000px;
+    width: calc(100% - 68px);
+    max-width: 1000px;
 }
 
 
@@ -746,6 +747,7 @@
 
 .base_slider_ctrl {
     width: 100%;
+    max-width: 100%;
 }
 
 .slider_infinito_ltsx {
