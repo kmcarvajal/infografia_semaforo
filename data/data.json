@@ -111,12 +111,12 @@
 			"iconoTitulo":"img/gasto_mensual_de_los_hogares.svg",
 			"titulo":"GASTO MENSUAL",
 			"titulo2": "DE LOS HOGARES",
-			"detalleTitulo" : "(Billones de pesos constantes, a precios de abril de 2026)",
+			"detalleTitulo" : "(Billones de pesos constantes, a precios de agosto de 2026)",
 			"fuente": "Raddar, cálculo EL TIEMPO",
-			"textoIndicadorUno": "Ene-abr 2025",
-			"textoIndicadorDos": "Ene-abr 2026",
-			"porcentaje1":"393",
-			"porcentaje2":"404",
+			"textoIndicadorUno": "Ene-nov 2025",
+			"textoIndicadorDos": "Ene-nov 2026",
+			"porcentaje1":"1.110",
+			"porcentaje2":"1.138",
 			"textoVariacion":"Variación",
 			"variacion":"2,6%"
 			
@@ -129,12 +129,12 @@
 			"titulo2": "DE LAS ENTIDADES FINANCIERAS",
 			"detalleTitulo" : "(Billones de pesos)",
 			"fuente": "Superfinanciera",
-			"textoIndicadorUno": "Ene-abr 2025",
-			"textoIndicadorDos": "Ene-abr 2026",
-			"porcentaje1":"9,1",
-			"porcentaje2":"8,8",
+			"textoIndicadorUno": "Ene-oct 2025",
+			"textoIndicadorDos": "Ene-oct 2026",
+			"porcentaje1":"23,1",
+			"porcentaje2":"23,7",
 			"textoVariacion":"Variación en un año",
-			"variacion":"-2,5%"
+			"variacion":"2,9%"
 		},
 		{
 			"id":"0",
@@ -143,12 +143,12 @@
 			"titulo2": "CEMENTO GRIS",
 			"detalleTitulo" : "(Millones de toneladas)",
 			"fuente": "Dane",
-			"textoIndicadorUno": "Ene-abr 2025",
-			"textoIndicadorDos": "Ene-abr 2026",
-			"porcentaje1":"3,97",
-			"porcentaje2":"4,19",
+			"textoIndicadorUno": "Ene-oct 2025",
+			"textoIndicadorDos": "Ene-oct 2026",
+			"porcentaje1":"10,73",
+			"porcentaje2":"11,05",
 			"textoVariacion":"Variación",
-			"variacion":"5,6%"
+			"variacion":"3,0%"
 			
 		},
 		{
@@ -158,12 +158,12 @@
 			"titulo2": "DE PASAJEROS",
 			"detalleTitulo" : "(Millones de pasajeros)",
 			"fuente": "Aerocivil",
-			"textoIndicadorUno": "Ene-may 2025",
-			"textoIndicadorDos": "Ene-may 2026",
-			"porcentaje1":"22,7",
-			"porcentaje2":"24,3",
+			"textoIndicadorUno": "Ene-nov 2025",
+			"textoIndicadorDos": "Ene-nov 2026",
+			"porcentaje1":"52,1",
+			"porcentaje2":"54,1",
 			"textoVariacion":"Variación en un año",
-			"variacion":"7,2%"
+			"variacion":"3,7%"
 			
 
 		},
@@ -174,12 +174,12 @@
 			"titulo2": "DE ENERGÍA ELÉCTRICA",
 			"detalleTitulo" : "(Gigavatios hora)",
 			"fuente": "XM",
-			"textoIndicadorUno": "Ene-may 2025",
-			"textoIndicadorDos": "Ene-may 2026",
-			"porcentaje1":"34.176",
-			"porcentaje2":"36.093",
+			"textoIndicadorUno": "Ene-nov 2025",
+			"textoIndicadorDos": "Ene-nov 2026",
+			"porcentaje1":"76.857",
+			"porcentaje2":"81.327",
 			"textoVariacion":"Variación en un año",
-			"variacion":"5,6%"
+			"variacion":"5,8%"
 
 		},
 		{
@@ -189,12 +189,12 @@
 			"titulo2": "DE OBRAS CIVILES",
 			"detalleTitulo" : "(Promedio durante lo corrido del año, precios constantes)",
 			"fuente": "Dane",
-			"textoIndicadorUno": "I trim. 2025",
-			"textoIndicadorDos": "I trim. 2026",
-			"porcentaje1":"91,0",
-			"porcentaje2":"91,5",
+			"textoIndicadorUno": "I a III trim. 2025",
+			"textoIndicadorDos": "I a III trim. 2026",
+			"porcentaje1":"100,2",
+			"porcentaje2":"109,5",
 			"textoVariacion":"Variación en un año",
-			"variacion":"0,6%"
+			"variacion":"9,4%"
 			
 
 		},
@@ -206,12 +206,12 @@
 			"titulo2": "AL POR MENOR",
 			"detalleTitulo" : "(Promedio mensual en lo corrido de año del Índice de ventas reales)",
 			"fuente": "Dane",
-			"textoIndicadorUno": "Ene-abr 2025",
-			"textoIndicadorDos": "Ene-abr 2026",
-			"porcentaje1":"117,4",
-			"porcentaje2":"131,7",
+			"textoIndicadorUno": "Ene-oct 2025",
+			"textoIndicadorDos": "Ene-oct 2026",
+			"porcentaje1":"125,8",
+			"porcentaje2":"139,4",
 			"textoVariacion":"Variación",
-			"variacion":"12,1%"
+			"variacion":"10,8%"
 		},
 		{
 			"id":"12",
@@ -220,12 +220,12 @@
 			"titulo2": "",
 			"detalleTitulo" : "(Millones de dólares)",
 			"fuente": "Dane",
-			"textoIndicadorUno": "Ene-abr 2025",
-			"textoIndicadorDos": "Ene-abr 2026",
-			"porcentaje1": "16.074",
-			"porcentaje2": "18.403",
+			"textoIndicadorUno": "Ene-oct 2025",
+			"textoIndicadorDos": "Ene-oct 2026",
+			"porcentaje1": "41.638",
+			"porcentaje2": "47.420",
 			"textoVariacion":"Variación",
-			"variacion":"14,5%"
+			"variacion":"13,9%"
 			
 		},
 		{
@@ -235,12 +235,12 @@
 			"titulo2": "NUEVOS",
 			"detalleTitulo" : "(Unidades matriculadas)",
 			"fuente": "Andemos",
-			"textoIndicadorUno": "Ene-may 2025",
-			"textoIndicadorDos": "Ene-may 2026",
-			"porcentaje1":"87.033",
-			"porcentaje2":"128.783",
+			"textoIndicadorUno": "Ene-nov 2025",
+			"textoIndicadorDos": "Ene-nov 2026",
+			"porcentaje1":"224.260",
+			"porcentaje2":"313.314",
 			"textoVariacion":"Variación en un año",
-			"variacion":"48,0%"
+			"variacion":"39,7%"
 			
 		}
 	]
