@@ -24,12 +24,12 @@
 			"titulo2": "DE VIAJES",
 			"detalleTitulo" : "(Promedio mensual del índice de ingresos descontando la inflación, a precios de 2026)",
 			"fuente": "Dane, cálculo EL TIEMPO",
-			"textoIndicadorUno": "Ene-abr 2025",
-			"textoIndicadorDos": "Ene-abr 2026",
-			"porcentaje1":"123,3",
-			"porcentaje2":"116,2",
+			"textoIndicadorUno": "Ene-oct 2025",
+			"textoIndicadorDos": "Ene-oct 2026",
+			"porcentaje1":"127,6",
+			"porcentaje2":"119,8",
 			"textoVariacion":"Variación en un año",
-			"variacion":"-5,7%"
+			"variacion":"-6,1%"
 			
 
 		},
@@ -41,12 +41,12 @@
 			"titulo2": "HOTELERA",
 			"detalleTitulo" : "(Porcentaje de ocupación, promedio mensual)",
 			"fuente": "Dane",
-			"textoIndicadorUno": "Ene-abr 2025",
-			"textoIndicadorDos": "Ene-abr 2026",
-			"porcentaje1":"49,3",
-			"porcentaje2":"48,4",
+			"textoIndicadorUno": "Ene-oct 2025",
+			"textoIndicadorDos": "Ene-oct 2026",
+			"porcentaje1":"50,1",
+			"porcentaje2":"48,2",
 			"textoVariacion":"Variación en un año",
-			"variacion":"-1,9%"
+			"variacion":"-3,6%"
 			
 		},
 		{
@@ -57,12 +57,12 @@
 			"titulo2": "PETROLERA",
 			"detalleTitulo" : "(Barriles diarios)",
 			"fuente": "ANH",
-			"textoIndicadorUno": "Ene-abr 2025",
-			"textoIndicadorDos": "Ene-abr 2026",
-			"porcentaje1":"746.922",
-			"porcentaje2":"736.836",
+			"textoIndicadorUno": "Ene-oct 2025",
+			"textoIndicadorDos": "Ene-oct 2026",
+			"porcentaje1":"746.586",
+			"porcentaje2":"729.605",
 			"textoVariacion":"Variación en un año",
-			"variacion":"-1,4%"
+			"variacion":"-2,3%"
 			
 
 		}
